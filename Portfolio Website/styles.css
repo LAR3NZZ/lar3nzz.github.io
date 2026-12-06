@@ -1,0 +1,131 @@
+
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('fonts/Oswald-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400 700;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Oswald', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.18)), url('IMG_8418.JPG');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    color: #111827;
+    margin: 0;
+}
+
+main {
+    max-width: 980px;
+    margin: 8px auto 10px;
+    padding: 20px 28px 24px;
+    background: rgba(255, 255, 255, 0.56);
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Oswald', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #111827;
+}
+
+p,
+li,
+label,
+legend,
+textarea,
+input,
+select,
+button,
+a {
+    color: #111827;
+}
+
+.repair{
+    width:200px;
+}
+
+.hero-profile {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 10px 0 20px;
+}
+
+.id-photo {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    border-radius: 50%;
+    border: 4px solid rgba(17, 24, 39, 0.9);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.profile-intro {
+    flex: 1;
+}
+
+.project-image {
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.projects .project-image:first-of-type,
+.projects .project-image:nth-of-type(2),
+.projects .project-image:nth-of-type(3) {
+    width: 250px;
+    height: 170px;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(17, 24, 39, 0.12);
+    border-radius: 14px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.project-card .project-link {
+    text-decoration: none;
+    color: #111827;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.project-card .project-link:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: rgba(35, 149, 224, 0.515);
+    color: white;
+    width: 100%;
+    font-family: 'Oswald', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+footer h3,
+footer h4,
+footer p,
+footer a,
+footer address {
+    font-family: 'Oswald', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
