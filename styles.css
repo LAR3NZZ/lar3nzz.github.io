@@ -69,19 +69,12 @@ a {
 }
 
 .project-image {
-    width: 250px;
-    height: 170px;
-    object-fit: cover;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
     display: block;
     margin: 10px 0;
     border-radius: 8px;
-}
-
-.projects .project-image:first-of-type,
-.projects .project-image:nth-of-type(2),
-.projects .project-image:nth-of-type(3) {
-    width: 250px;
-    height: 170px;
 }
 
 .project-list {
